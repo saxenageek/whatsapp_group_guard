@@ -1,0 +1,26 @@
+# Core MCP server (repo by msaelices) - installs the example MCP server
+# If you prefer a specific tag/commit, replace @main with the tag/commit hash
+git+https://github.com/msaelices/whatsapp-mcp-server.git@main#egg=whatsapp-mcp-server
+
+# MCP client library used by the project
+mcp
+
+# WhatsApp / Green API helpers
+# The `greenapi` package was a placeholder and is not available on PyPI.
+# Use `httpx` to call Green API REST endpoints directly (example client available).
+
+# HTTP client for interacting with external APIs
+httpx
+
+# OpenAI official client used by summarizer
+openai
+
+# Helpful for serving or running MCP servers/examples
+fastapi
+uvicorn
+
+# Environment & config helpers
+python-dotenv
+
+# Optional: add redis if you want a persistent rate-limit store
+# redis
